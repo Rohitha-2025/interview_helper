@@ -1,0 +1,2540 @@
+{
+  "Amazon": {
+    "company": "Amazon",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Flipkart": {
+    "company": "Flipkart",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Google": {
+    "company": "Google",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find factorial of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Factorial",
+        "testcases": [
+          {
+            "input": "5",
+            "output": "120"
+          },
+          {
+            "input": "3",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Find second largest element",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Second largest",
+        "testcases": [
+          {
+            "input": "5\n1 5 3 4 2",
+            "output": "4"
+          },
+          {
+            "input": "4\n10 20 30 40",
+            "output": "30"
+          }
+        ]
+      },
+      {
+        "question": "Check balanced parentheses",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "()[]{}",
+            "output": "Yes"
+          },
+          {
+            "input": "(]",
+            "output": "No"
+          }
+        ]
+      }
+    ]
+  },
+  "Microsoft": {
+    "company": "Microsoft",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find minimum in an array",
+        "difficulty": "Easy",
+        "input_format": "N followed by N integers",
+        "output_format": "Minimum value",
+        "testcases": [
+          {
+            "input": "5\n3 1 4 2 5",
+            "output": "1"
+          },
+          {
+            "input": "3\n7 9 6",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Count frequency of a character",
+        "difficulty": "Medium",
+        "input_format": "String S and character C",
+        "output_format": "Frequency count",
+        "testcases": [
+          {
+            "input": "banana a",
+            "output": "3"
+          },
+          {
+            "input": "apple p",
+            "output": "2"
+          }
+        ]
+      },
+      {
+        "question": "Find first non-repeating character",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Character",
+        "testcases": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabb",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Apple": {
+    "company": "Apple",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Count vowels in a string",
+        "difficulty": "Easy",
+        "input_format": "A string S",
+        "output_format": "Number of vowels",
+        "testcases": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "education",
+            "output": "5"
+          }
+        ]
+      },
+      {
+        "question": "Find missing number from 1 to N",
+        "difficulty": "Medium",
+        "input_format": "N and N-1 numbers",
+        "output_format": "Missing number",
+        "testcases": [
+          {
+            "input": "5\n1 2 3 5",
+            "output": "4"
+          },
+          {
+            "input": "4\n1 2 4",
+            "output": "3"
+          }
+        ]
+      },
+      {
+        "question": "Rotate array by K positions",
+        "difficulty": "Hard",
+        "input_format": "N, K and array",
+        "output_format": "Rotated array",
+        "testcases": [
+          {
+            "input": "5 2\n1 2 3 4 5",
+            "output": "3 4 5 1 2"
+          },
+          {
+            "input": "4 1\n9 8 7 6",
+            "output": "6 9 8 7"
+          }
+        ]
+      }
+    ]
+  },
+  "Meta": {
+    "company": "Meta",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Netflix": {
+    "company": "Netflix",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Adobe": {
+    "company": "Adobe",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find factorial of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Factorial",
+        "testcases": [
+          {
+            "input": "5",
+            "output": "120"
+          },
+          {
+            "input": "3",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Find second largest element",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Second largest",
+        "testcases": [
+          {
+            "input": "5\n1 5 3 4 2",
+            "output": "4"
+          },
+          {
+            "input": "4\n10 20 30 40",
+            "output": "30"
+          }
+        ]
+      },
+      {
+        "question": "Check balanced parentheses",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "()[]{}",
+            "output": "Yes"
+          },
+          {
+            "input": "(]",
+            "output": "No"
+          }
+        ]
+      }
+    ]
+  },
+  "IBM": {
+    "company": "IBM",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find minimum in an array",
+        "difficulty": "Easy",
+        "input_format": "N followed by N integers",
+        "output_format": "Minimum value",
+        "testcases": [
+          {
+            "input": "5\n3 1 4 2 5",
+            "output": "1"
+          },
+          {
+            "input": "3\n7 9 6",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Count frequency of a character",
+        "difficulty": "Medium",
+        "input_format": "String S and character C",
+        "output_format": "Frequency count",
+        "testcases": [
+          {
+            "input": "banana a",
+            "output": "3"
+          },
+          {
+            "input": "apple p",
+            "output": "2"
+          }
+        ]
+      },
+      {
+        "question": "Find first non-repeating character",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Character",
+        "testcases": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabb",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Intel": {
+    "company": "Intel",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Count vowels in a string",
+        "difficulty": "Easy",
+        "input_format": "A string S",
+        "output_format": "Number of vowels",
+        "testcases": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "education",
+            "output": "5"
+          }
+        ]
+      },
+      {
+        "question": "Find missing number from 1 to N",
+        "difficulty": "Medium",
+        "input_format": "N and N-1 numbers",
+        "output_format": "Missing number",
+        "testcases": [
+          {
+            "input": "5\n1 2 3 5",
+            "output": "4"
+          },
+          {
+            "input": "4\n1 2 4",
+            "output": "3"
+          }
+        ]
+      },
+      {
+        "question": "Rotate array by K positions",
+        "difficulty": "Hard",
+        "input_format": "N, K and array",
+        "output_format": "Rotated array",
+        "testcases": [
+          {
+            "input": "5 2\n1 2 3 4 5",
+            "output": "3 4 5 1 2"
+          },
+          {
+            "input": "4 1\n9 8 7 6",
+            "output": "6 9 8 7"
+          }
+        ]
+      }
+    ]
+  },
+  "Oracle": {
+    "company": "Oracle",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Samsung": {
+    "company": "Samsung",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Tesla": {
+    "company": "Tesla",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find factorial of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Factorial",
+        "testcases": [
+          {
+            "input": "5",
+            "output": "120"
+          },
+          {
+            "input": "3",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Find second largest element",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Second largest",
+        "testcases": [
+          {
+            "input": "5\n1 5 3 4 2",
+            "output": "4"
+          },
+          {
+            "input": "4\n10 20 30 40",
+            "output": "30"
+          }
+        ]
+      },
+      {
+        "question": "Check balanced parentheses",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "()[]{}",
+            "output": "Yes"
+          },
+          {
+            "input": "(]",
+            "output": "No"
+          }
+        ]
+      }
+    ]
+  },
+  "Uber": {
+    "company": "Uber",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find minimum in an array",
+        "difficulty": "Easy",
+        "input_format": "N followed by N integers",
+        "output_format": "Minimum value",
+        "testcases": [
+          {
+            "input": "5\n3 1 4 2 5",
+            "output": "1"
+          },
+          {
+            "input": "3\n7 9 6",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Count frequency of a character",
+        "difficulty": "Medium",
+        "input_format": "String S and character C",
+        "output_format": "Frequency count",
+        "testcases": [
+          {
+            "input": "banana a",
+            "output": "3"
+          },
+          {
+            "input": "apple p",
+            "output": "2"
+          }
+        ]
+      },
+      {
+        "question": "Find first non-repeating character",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Character",
+        "testcases": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabb",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Airbnb": {
+    "company": "Airbnb",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Count vowels in a string",
+        "difficulty": "Easy",
+        "input_format": "A string S",
+        "output_format": "Number of vowels",
+        "testcases": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "education",
+            "output": "5"
+          }
+        ]
+      },
+      {
+        "question": "Find missing number from 1 to N",
+        "difficulty": "Medium",
+        "input_format": "N and N-1 numbers",
+        "output_format": "Missing number",
+        "testcases": [
+          {
+            "input": "5\n1 2 3 5",
+            "output": "4"
+          },
+          {
+            "input": "4\n1 2 4",
+            "output": "3"
+          }
+        ]
+      },
+      {
+        "question": "Rotate array by K positions",
+        "difficulty": "Hard",
+        "input_format": "N, K and array",
+        "output_format": "Rotated array",
+        "testcases": [
+          {
+            "input": "5 2\n1 2 3 4 5",
+            "output": "3 4 5 1 2"
+          },
+          {
+            "input": "4 1\n9 8 7 6",
+            "output": "6 9 8 7"
+          }
+        ]
+      }
+    ]
+  },
+  "PayPal": {
+    "company": "PayPal",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Stripe": {
+    "company": "Stripe",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Salesforce": {
+    "company": "Salesforce",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find factorial of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Factorial",
+        "testcases": [
+          {
+            "input": "5",
+            "output": "120"
+          },
+          {
+            "input": "3",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Find second largest element",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Second largest",
+        "testcases": [
+          {
+            "input": "5\n1 5 3 4 2",
+            "output": "4"
+          },
+          {
+            "input": "4\n10 20 30 40",
+            "output": "30"
+          }
+        ]
+      },
+      {
+        "question": "Check balanced parentheses",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "()[]{}",
+            "output": "Yes"
+          },
+          {
+            "input": "(]",
+            "output": "No"
+          }
+        ]
+      }
+    ]
+  },
+  "LinkedIn": {
+    "company": "LinkedIn",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find minimum in an array",
+        "difficulty": "Easy",
+        "input_format": "N followed by N integers",
+        "output_format": "Minimum value",
+        "testcases": [
+          {
+            "input": "5\n3 1 4 2 5",
+            "output": "1"
+          },
+          {
+            "input": "3\n7 9 6",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Count frequency of a character",
+        "difficulty": "Medium",
+        "input_format": "String S and character C",
+        "output_format": "Frequency count",
+        "testcases": [
+          {
+            "input": "banana a",
+            "output": "3"
+          },
+          {
+            "input": "apple p",
+            "output": "2"
+          }
+        ]
+      },
+      {
+        "question": "Find first non-repeating character",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Character",
+        "testcases": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabb",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Twitter": {
+    "company": "Twitter",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Count vowels in a string",
+        "difficulty": "Easy",
+        "input_format": "A string S",
+        "output_format": "Number of vowels",
+        "testcases": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "education",
+            "output": "5"
+          }
+        ]
+      },
+      {
+        "question": "Find missing number from 1 to N",
+        "difficulty": "Medium",
+        "input_format": "N and N-1 numbers",
+        "output_format": "Missing number",
+        "testcases": [
+          {
+            "input": "5\n1 2 3 5",
+            "output": "4"
+          },
+          {
+            "input": "4\n1 2 4",
+            "output": "3"
+          }
+        ]
+      },
+      {
+        "question": "Rotate array by K positions",
+        "difficulty": "Hard",
+        "input_format": "N, K and array",
+        "output_format": "Rotated array",
+        "testcases": [
+          {
+            "input": "5 2\n1 2 3 4 5",
+            "output": "3 4 5 1 2"
+          },
+          {
+            "input": "4 1\n9 8 7 6",
+            "output": "6 9 8 7"
+          }
+        ]
+      }
+    ]
+  },
+  "Snap": {
+    "company": "Snap",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Spotify": {
+    "company": "Spotify",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Zoho": {
+    "company": "Zoho",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find factorial of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Factorial",
+        "testcases": [
+          {
+            "input": "5",
+            "output": "120"
+          },
+          {
+            "input": "3",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Find second largest element",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Second largest",
+        "testcases": [
+          {
+            "input": "5\n1 5 3 4 2",
+            "output": "4"
+          },
+          {
+            "input": "4\n10 20 30 40",
+            "output": "30"
+          }
+        ]
+      },
+      {
+        "question": "Check balanced parentheses",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "()[]{}",
+            "output": "Yes"
+          },
+          {
+            "input": "(]",
+            "output": "No"
+          }
+        ]
+      }
+    ]
+  },
+  "Infosys": {
+    "company": "Infosys",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find minimum in an array",
+        "difficulty": "Easy",
+        "input_format": "N followed by N integers",
+        "output_format": "Minimum value",
+        "testcases": [
+          {
+            "input": "5\n3 1 4 2 5",
+            "output": "1"
+          },
+          {
+            "input": "3\n7 9 6",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Count frequency of a character",
+        "difficulty": "Medium",
+        "input_format": "String S and character C",
+        "output_format": "Frequency count",
+        "testcases": [
+          {
+            "input": "banana a",
+            "output": "3"
+          },
+          {
+            "input": "apple p",
+            "output": "2"
+          }
+        ]
+      },
+      {
+        "question": "Find first non-repeating character",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Character",
+        "testcases": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabb",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "TCS": {
+    "company": "TCS",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Count vowels in a string",
+        "difficulty": "Easy",
+        "input_format": "A string S",
+        "output_format": "Number of vowels",
+        "testcases": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "education",
+            "output": "5"
+          }
+        ]
+      },
+      {
+        "question": "Find missing number from 1 to N",
+        "difficulty": "Medium",
+        "input_format": "N and N-1 numbers",
+        "output_format": "Missing number",
+        "testcases": [
+          {
+            "input": "5\n1 2 3 5",
+            "output": "4"
+          },
+          {
+            "input": "4\n1 2 4",
+            "output": "3"
+          }
+        ]
+      },
+      {
+        "question": "Rotate array by K positions",
+        "difficulty": "Hard",
+        "input_format": "N, K and array",
+        "output_format": "Rotated array",
+        "testcases": [
+          {
+            "input": "5 2\n1 2 3 4 5",
+            "output": "3 4 5 1 2"
+          },
+          {
+            "input": "4 1\n9 8 7 6",
+            "output": "6 9 8 7"
+          }
+        ]
+      }
+    ]
+  },
+  "Wipro": {
+    "company": "Wipro",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "HCL": {
+    "company": "HCL",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Capgemini": {
+    "company": "Capgemini",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find factorial of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Factorial",
+        "testcases": [
+          {
+            "input": "5",
+            "output": "120"
+          },
+          {
+            "input": "3",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Find second largest element",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Second largest",
+        "testcases": [
+          {
+            "input": "5\n1 5 3 4 2",
+            "output": "4"
+          },
+          {
+            "input": "4\n10 20 30 40",
+            "output": "30"
+          }
+        ]
+      },
+      {
+        "question": "Check balanced parentheses",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "()[]{}",
+            "output": "Yes"
+          },
+          {
+            "input": "(]",
+            "output": "No"
+          }
+        ]
+      }
+    ]
+  },
+  "Accenture": {
+    "company": "Accenture",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find minimum in an array",
+        "difficulty": "Easy",
+        "input_format": "N followed by N integers",
+        "output_format": "Minimum value",
+        "testcases": [
+          {
+            "input": "5\n3 1 4 2 5",
+            "output": "1"
+          },
+          {
+            "input": "3\n7 9 6",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Count frequency of a character",
+        "difficulty": "Medium",
+        "input_format": "String S and character C",
+        "output_format": "Frequency count",
+        "testcases": [
+          {
+            "input": "banana a",
+            "output": "3"
+          },
+          {
+            "input": "apple p",
+            "output": "2"
+          }
+        ]
+      },
+      {
+        "question": "Find first non-repeating character",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Character",
+        "testcases": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabb",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Cognizant": {
+    "company": "Cognizant",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Count vowels in a string",
+        "difficulty": "Easy",
+        "input_format": "A string S",
+        "output_format": "Number of vowels",
+        "testcases": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "education",
+            "output": "5"
+          }
+        ]
+      },
+      {
+        "question": "Find missing number from 1 to N",
+        "difficulty": "Medium",
+        "input_format": "N and N-1 numbers",
+        "output_format": "Missing number",
+        "testcases": [
+          {
+            "input": "5\n1 2 3 5",
+            "output": "4"
+          },
+          {
+            "input": "4\n1 2 4",
+            "output": "3"
+          }
+        ]
+      },
+      {
+        "question": "Rotate array by K positions",
+        "difficulty": "Hard",
+        "input_format": "N, K and array",
+        "output_format": "Rotated array",
+        "testcases": [
+          {
+            "input": "5 2\n1 2 3 4 5",
+            "output": "3 4 5 1 2"
+          },
+          {
+            "input": "4 1\n9 8 7 6",
+            "output": "6 9 8 7"
+          }
+        ]
+      }
+    ]
+  },
+  "Deloitte": {
+    "company": "Deloitte",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "EY": {
+    "company": "EY",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "KPMG": {
+    "company": "KPMG",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find factorial of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Factorial",
+        "testcases": [
+          {
+            "input": "5",
+            "output": "120"
+          },
+          {
+            "input": "3",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Find second largest element",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Second largest",
+        "testcases": [
+          {
+            "input": "5\n1 5 3 4 2",
+            "output": "4"
+          },
+          {
+            "input": "4\n10 20 30 40",
+            "output": "30"
+          }
+        ]
+      },
+      {
+        "question": "Check balanced parentheses",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "()[]{}",
+            "output": "Yes"
+          },
+          {
+            "input": "(]",
+            "output": "No"
+          }
+        ]
+      }
+    ]
+  },
+  "PwC": {
+    "company": "PwC",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find minimum in an array",
+        "difficulty": "Easy",
+        "input_format": "N followed by N integers",
+        "output_format": "Minimum value",
+        "testcases": [
+          {
+            "input": "5\n3 1 4 2 5",
+            "output": "1"
+          },
+          {
+            "input": "3\n7 9 6",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Count frequency of a character",
+        "difficulty": "Medium",
+        "input_format": "String S and character C",
+        "output_format": "Frequency count",
+        "testcases": [
+          {
+            "input": "banana a",
+            "output": "3"
+          },
+          {
+            "input": "apple p",
+            "output": "2"
+          }
+        ]
+      },
+      {
+        "question": "Find first non-repeating character",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Character",
+        "testcases": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabb",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Goldman Sachs": {
+    "company": "Goldman Sachs",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Count vowels in a string",
+        "difficulty": "Easy",
+        "input_format": "A string S",
+        "output_format": "Number of vowels",
+        "testcases": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "education",
+            "output": "5"
+          }
+        ]
+      },
+      {
+        "question": "Find missing number from 1 to N",
+        "difficulty": "Medium",
+        "input_format": "N and N-1 numbers",
+        "output_format": "Missing number",
+        "testcases": [
+          {
+            "input": "5\n1 2 3 5",
+            "output": "4"
+          },
+          {
+            "input": "4\n1 2 4",
+            "output": "3"
+          }
+        ]
+      },
+      {
+        "question": "Rotate array by K positions",
+        "difficulty": "Hard",
+        "input_format": "N, K and array",
+        "output_format": "Rotated array",
+        "testcases": [
+          {
+            "input": "5 2\n1 2 3 4 5",
+            "output": "3 4 5 1 2"
+          },
+          {
+            "input": "4 1\n9 8 7 6",
+            "output": "6 9 8 7"
+          }
+        ]
+      }
+    ]
+  },
+  "Morgan Stanley": {
+    "company": "Morgan Stanley",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "JP Morgan": {
+    "company": "JP Morgan",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Visa": {
+    "company": "Visa",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find factorial of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Factorial",
+        "testcases": [
+          {
+            "input": "5",
+            "output": "120"
+          },
+          {
+            "input": "3",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Find second largest element",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Second largest",
+        "testcases": [
+          {
+            "input": "5\n1 5 3 4 2",
+            "output": "4"
+          },
+          {
+            "input": "4\n10 20 30 40",
+            "output": "30"
+          }
+        ]
+      },
+      {
+        "question": "Check balanced parentheses",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "()[]{}",
+            "output": "Yes"
+          },
+          {
+            "input": "(]",
+            "output": "No"
+          }
+        ]
+      }
+    ]
+  },
+  "Mastercard": {
+    "company": "Mastercard",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find minimum in an array",
+        "difficulty": "Easy",
+        "input_format": "N followed by N integers",
+        "output_format": "Minimum value",
+        "testcases": [
+          {
+            "input": "5\n3 1 4 2 5",
+            "output": "1"
+          },
+          {
+            "input": "3\n7 9 6",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Count frequency of a character",
+        "difficulty": "Medium",
+        "input_format": "String S and character C",
+        "output_format": "Frequency count",
+        "testcases": [
+          {
+            "input": "banana a",
+            "output": "3"
+          },
+          {
+            "input": "apple p",
+            "output": "2"
+          }
+        ]
+      },
+      {
+        "question": "Find first non-repeating character",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Character",
+        "testcases": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabb",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "American Express": {
+    "company": "American Express",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Count vowels in a string",
+        "difficulty": "Easy",
+        "input_format": "A string S",
+        "output_format": "Number of vowels",
+        "testcases": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "education",
+            "output": "5"
+          }
+        ]
+      },
+      {
+        "question": "Find missing number from 1 to N",
+        "difficulty": "Medium",
+        "input_format": "N and N-1 numbers",
+        "output_format": "Missing number",
+        "testcases": [
+          {
+            "input": "5\n1 2 3 5",
+            "output": "4"
+          },
+          {
+            "input": "4\n1 2 4",
+            "output": "3"
+          }
+        ]
+      },
+      {
+        "question": "Rotate array by K positions",
+        "difficulty": "Hard",
+        "input_format": "N, K and array",
+        "output_format": "Rotated array",
+        "testcases": [
+          {
+            "input": "5 2\n1 2 3 4 5",
+            "output": "3 4 5 1 2"
+          },
+          {
+            "input": "4 1\n9 8 7 6",
+            "output": "6 9 8 7"
+          }
+        ]
+      }
+    ]
+  },
+  "PhonePe": {
+    "company": "PhonePe",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Razorpay": {
+    "company": "Razorpay",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Swiggy": {
+    "company": "Swiggy",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find factorial of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Factorial",
+        "testcases": [
+          {
+            "input": "5",
+            "output": "120"
+          },
+          {
+            "input": "3",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Find second largest element",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Second largest",
+        "testcases": [
+          {
+            "input": "5\n1 5 3 4 2",
+            "output": "4"
+          },
+          {
+            "input": "4\n10 20 30 40",
+            "output": "30"
+          }
+        ]
+      },
+      {
+        "question": "Check balanced parentheses",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "()[]{}",
+            "output": "Yes"
+          },
+          {
+            "input": "(]",
+            "output": "No"
+          }
+        ]
+      }
+    ]
+  },
+  "Zomato": {
+    "company": "Zomato",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find minimum in an array",
+        "difficulty": "Easy",
+        "input_format": "N followed by N integers",
+        "output_format": "Minimum value",
+        "testcases": [
+          {
+            "input": "5\n3 1 4 2 5",
+            "output": "1"
+          },
+          {
+            "input": "3\n7 9 6",
+            "output": "6"
+          }
+        ]
+      },
+      {
+        "question": "Count frequency of a character",
+        "difficulty": "Medium",
+        "input_format": "String S and character C",
+        "output_format": "Frequency count",
+        "testcases": [
+          {
+            "input": "banana a",
+            "output": "3"
+          },
+          {
+            "input": "apple p",
+            "output": "2"
+          }
+        ]
+      },
+      {
+        "question": "Find first non-repeating character",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Character",
+        "testcases": [
+          {
+            "input": "swiss",
+            "output": "w"
+          },
+          {
+            "input": "aabb",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  },
+  "Byju's": {
+    "company": "Byju's",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Count vowels in a string",
+        "difficulty": "Easy",
+        "input_format": "A string S",
+        "output_format": "Number of vowels",
+        "testcases": [
+          {
+            "input": "hello",
+            "output": "2"
+          },
+          {
+            "input": "education",
+            "output": "5"
+          }
+        ]
+      },
+      {
+        "question": "Find missing number from 1 to N",
+        "difficulty": "Medium",
+        "input_format": "N and N-1 numbers",
+        "output_format": "Missing number",
+        "testcases": [
+          {
+            "input": "5\n1 2 3 5",
+            "output": "4"
+          },
+          {
+            "input": "4\n1 2 4",
+            "output": "3"
+          }
+        ]
+      },
+      {
+        "question": "Rotate array by K positions",
+        "difficulty": "Hard",
+        "input_format": "N, K and array",
+        "output_format": "Rotated array",
+        "testcases": [
+          {
+            "input": "5 2\n1 2 3 4 5",
+            "output": "3 4 5 1 2"
+          },
+          {
+            "input": "4 1\n9 8 7 6",
+            "output": "6 9 8 7"
+          }
+        ]
+      }
+    ]
+  },
+  "Ola": {
+    "company": "Ola",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Find sum of digits of a number",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Sum of digits",
+        "testcases": [
+          {
+            "input": "123",
+            "output": "6"
+          },
+          {
+            "input": "405",
+            "output": "9"
+          }
+        ]
+      },
+      {
+        "question": "Reverse an array",
+        "difficulty": "Medium",
+        "input_format": "N followed by N integers",
+        "output_format": "Reversed array",
+        "testcases": [
+          {
+            "input": "4\n1 2 3 4",
+            "output": "4 3 2 1"
+          },
+          {
+            "input": "3\n9 8 7",
+            "output": "7 8 9"
+          }
+        ]
+      },
+      {
+        "question": "Longest substring without repeating characters",
+        "difficulty": "Hard",
+        "input_format": "String S",
+        "output_format": "Length",
+        "testcases": [
+          {
+            "input": "abcabcbb",
+            "output": "3"
+          },
+          {
+            "input": "bbbbb",
+            "output": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Paytm": {
+    "company": "Paytm",
+    "total_questions": 3,
+    "questions": [
+      {
+        "question": "Check even or odd",
+        "difficulty": "Easy",
+        "input_format": "An integer N",
+        "output_format": "Even or Odd",
+        "testcases": [
+          {
+            "input": "7",
+            "output": "Odd"
+          },
+          {
+            "input": "10",
+            "output": "Even"
+          }
+        ]
+      },
+      {
+        "question": "Check palindrome string",
+        "difficulty": "Medium",
+        "input_format": "A string S",
+        "output_format": "Yes or No",
+        "testcases": [
+          {
+            "input": "madam",
+            "output": "Yes"
+          },
+          {
+            "input": "hello",
+            "output": "No"
+          }
+        ]
+      },
+      {
+        "question": "Maximum subarray sum",
+        "difficulty": "Hard",
+        "input_format": "N followed by N integers",
+        "output_format": "Maximum sum",
+        "testcases": [
+          {
+            "input": "5\n1 -2 3 4 -1",
+            "output": "7"
+          },
+          {
+            "input": "4\n-2 -3 -1 -4",
+            "output": "-1"
+          }
+        ]
+      }
+    ]
+  }
+}

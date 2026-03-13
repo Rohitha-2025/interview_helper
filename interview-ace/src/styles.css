@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: white;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.interview-container {
+  width: 420px;
+  background: #0f172a;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.header {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* 🤖 ROBOT */
+.robot {
+  display: flex;
+  justify-content: center;
+  margin: 14px 0;
+}
+
+.head {
+  width: 90px;
+  height: 90px;
+  background: #1e293b;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 0 14px rgba(34, 197, 94, 0.4);
+}
+
+.eyes {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.eyes span {
+  width: 14px;
+  height: 14px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+
+.mouth {
+  width: 36px;
+  height: 6px;
+  background: #94a3b8;
+  border-radius: 4px;
+  margin: auto;
+}
+
+/* Talking animation */
+.robot.talking .mouth {
+  animation: talk 0.3s infinite;
+}
+
+@keyframes talk {
+  0% { height: 6px; }
+  50% { height: 14px; }
+  100% { height: 6px; }
+}
+
+/* 💬 CHAT */
+.chat {
+  min-height: 180px;
+}
+
+.bubble {
+  padding: 10px;
+  border-radius: 10px;
+  margin: 6px 0;
+  max-width: 90%;
+}
+
+.bubble.ai {
+  background: #1e293b;
+}
+
+.bubble.user {
+  background: #2563eb;
+  align-self: flex-end;
+}
+
+/* 🎤 MIC */
+.mic {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  background: #22c55e;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}

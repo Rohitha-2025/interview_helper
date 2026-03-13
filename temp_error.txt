@@ -1,0 +1,1 @@
+{"error":{"message":"First message must be from user (or after system message)","code":"invalid_request_error","request_id":"20260228_67e1e954-e8dc-4ecd-9c2e-326603dd6ec0"}}
