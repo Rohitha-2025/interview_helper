@@ -257,7 +257,7 @@ const Profile = () => {
                     exit={{ opacity: 0, y: -20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-1/2 -translate-y-1/2 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl"
+                    className="fixed top-1/2 -translate-y-1/2 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl max-h-[85vh] overflow-y-auto"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="font-display font-semibold text-foreground text-lg">Edit Username</h3>
@@ -336,7 +336,7 @@ const Profile = () => {
                     exit={{ opacity: 0, y: -20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-1/2 -translate-y-1/2 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl"
+                    className="fixed top-1/2 -translate-y-1/2 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl max-h-[85vh] overflow-y-auto"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="font-display font-semibold text-foreground text-lg">Edit Dream Company</h3>
@@ -415,7 +415,7 @@ const Profile = () => {
                     exit={{ opacity: 0, y: -20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-1/2 -translate-y-1/2 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl"
+                    className="fixed top-1/2 -translate-y-1/2 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl max-h-[85vh] overflow-y-auto"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="font-display font-semibold text-foreground text-lg">Edit Profile Photo</h3>
