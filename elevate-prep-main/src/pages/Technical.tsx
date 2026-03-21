@@ -4,8 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { Play, CheckCircle, ArrowLeft, ArrowRight, Loader2, ChevronDown, ChevronUp } from "lucide-react";
 import TopNav from "@/components/TopNav";
 import { getTechnicalQuestionsByCompany } from "@/lib/questionLoader";
-import { executeService, quizService } from "@/services/api";
-import { useUserData } from "@/hooks/useUserData";
+import { executeService } from "@/services/api";
 
 interface TechnicalQuestion {
   question: string;
@@ -83,7 +82,6 @@ int main() {
 
 const Technical = () => {
   const navigate = useNavigate();
-  const { user, profile } = useUserData();
 
   const [current, setCurrent] = useState(0);
   const [techQuestions, setTechQuestions] = useState<TechnicalQuestion[]>([]);
@@ -111,8 +109,9 @@ const Technical = () => {
         const companies = Object.keys(data).sort();
         setAvailableCompanies(companies);
 
-        // Get initial company from useUserData or use first available
-        const savedCompany = profile?.dreamCompany || "";
+        // Get initial company from localStorage or use first available
+        const userProfile = JSON.parse(localStorage.getItem("profile") || "{}");
+        const savedCompany = userProfile.dreamCompany || "";
 
         if (savedCompany && companies.includes(savedCompany)) {
           setSelectedCompany(savedCompany);
@@ -149,8 +148,9 @@ const Technical = () => {
         setQuestionCodes(initialCodes);
         setQuestionLanguages(initialLanguages);
 
-        // Always start fresh — no restored submissions
-        setSubmittedQuestions({});
+        // Load submitted questions from localStorage
+        const savedSubmissions = JSON.parse(localStorage.getItem(`technicalSubmissions_${selectedCompany}`) || "{}");
+        setSubmittedQuestions(savedSubmissions);
       } catch (error) {
         console.error('Error loading questions:', error);
       } finally {
@@ -324,46 +324,44 @@ const Technical = () => {
 
   const saveTechnicalTestResult = async () => {
     try {
-      if (!user || (!user.id && !user.email)) {
+      const user = JSON.parse(localStorage.getItem("user") || "{}");
+      console.log('User from localStorage:', user);
+      if (!user.id && !user.email) {
         alert('Error: User not logged in. Please sign in first.');
         return;
       }
 
+      const userId = user.id || user.email;
+
+      // Calculate total score
       const totalPassed = Object.values(submittedQuestions).filter(sub => sub.result === 1).length;
 
-      console.log('Syncing technical result to database...');
-      const result = await quizService.saveResult(user.id, "technical", totalPassed, techQuestions.length);
-      
-      if (result.error) {
-        throw new Error(result.error);
-      }
-      
-      console.log('✅ Synced to database successfully', result);
+      // Save result to localStorage
+      const savedResults = JSON.parse(localStorage.getItem("quizResults") || "[]");
+      const newResult = {
+        id: Date.now(),
+        userId: userId,
+        quizType: "technical",
+        company: selectedCompany,
+        score: totalPassed,
+        totalQuestions: techQuestions.length,
+        timestamp: new Date().toISOString(),
+        submissions: submittedQuestions
+      };
 
-      // Force the global hook to fetch the newly earned stats
-      window.dispatchEvent(new Event('userDataUpdated'));
+      savedResults.push(newResult);
+      localStorage.setItem("quizResults", JSON.stringify(savedResults));
+      console.log('✅ Test result saved to localStorage:', newResult);
 
-      if (result.stats) {
-        alert(`✅ Test saved!\nCredits earned: ${result.stats.creditsEarned} | Streak: ${result.stats.currentStreak} day(s)\n\nYou can try again or go home.`);
-      } else {
-        alert('✅ Test result saved!');
-      }
-
-      // Reset quiz so user can take another test immediately
-      setTestSubmitted(false);
-      setQuizStarted(false);
-      setCurrent(0);
-      setSubmittedQuestions({});
-      setTechQuestions([]);
-      setQuestionCodes({});
-    } catch (error: any) {
-      console.error("Error saving quiz result:", error);
-      alert('⚠️ Result failed to sync with server. Error: ' + error.message);
+      alert('✅ Test submitted successfully!');
+      navigate("/home");
+    } catch (error) {
+      console.error("Error saving test result:", error);
+      alert('Error: ' + error.message);
     }
   };
 
-
-  if (loading && quizStarted) {
+  if (loading) {
     return (
       <div className="min-h-screen bg-background flex items-center justify-center">
         <TopNav />
@@ -405,7 +403,7 @@ const Technical = () => {
               {/* Challenge Info */}
               <div className="grid sm:grid-cols-3 gap-4 p-4 bg-background/50 rounded-xl border border-border/20">
                 <div className="text-center">
-                  <div className="text-2xl font-bold gradient-text">3</div>
+                  <div className="text-2xl font-bold gradient-text">18</div>
                   <div className="text-xs text-muted-foreground mt-1">Coding Problems</div>
                 </div>
                 <div className="text-center">
@@ -432,7 +430,7 @@ const Technical = () => {
               <div className="space-y-3 p-4 bg-info/5 border border-info/20 rounded-xl">
                 <p className="text-sm font-semibold text-foreground">📌 Tips:</p>
                 <ul className="text-sm text-muted-foreground space-y-2">
-                  <li>• Solve 3 coding problems</li>
+                  <li>• Solve 18 coding problems</li>
                   <li>• Support for Python, JavaScript, C++, Java, C</li>
                   <li>• Run tests before submitting</li>
                   <li>• Review failed test cases</li>
@@ -571,7 +569,7 @@ const Technical = () => {
             )}
 
             {/* Action Buttons */}
-            <div className="flex gap-4 justify-center pt-4 flex-wrap">
+            <div className="flex gap-4 justify-center pt-4">
               <motion.button
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
@@ -580,7 +578,6 @@ const Technical = () => {
               >
                 Save Result
               </motion.button>
-
 
               <motion.button
                 whileHover={{ scale: 1.02 }}
