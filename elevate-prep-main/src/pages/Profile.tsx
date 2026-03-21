@@ -176,27 +176,27 @@ const Profile = () => {
               </div>
             </motion.button>
 
-            {/* Profile Edit Menu - Fixed at top */}
+            {/* Profile Edit Menu - Appears in center */}
             <AnimatePresence>
               {showProfileMenu && (
-                <>
+                <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
                   {/* Backdrop */}
                   <motion.div
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
                     onClick={() => setShowProfileMenu(false)}
-                    className="fixed inset-0 z-40"
+                    className="absolute inset-0 bg-black/50"
                   />
 
-                  {/* Menu at Top */}
+                  {/* Menu Modal */}
                   <motion.div
-                    initial={{ opacity: 0, y: -20, scale: 0.95 }}
+                    initial={{ opacity: 0, y: 20, scale: 0.95 }}
                     animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -20, scale: 0.95 }}
+                    exit={{ opacity: 0, y: 20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-20 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-4 space-y-2 z-50 shadow-2xl"
+                    className="relative w-full max-w-sm glass-strong rounded-2xl p-4 space-y-2 shadow-2xl"
                   >
                     <div className="flex items-center justify-between mb-3">
                       <h3 className="font-display font-semibold text-foreground text-sm">Edit Profile</h3>
@@ -233,31 +233,31 @@ const Profile = () => {
                       </motion.button>
                     ))}
                   </motion.div>
-                </>
+                </div>
               )}
             </AnimatePresence>
 
-            {/* Edit Modal - Appears at top */}
+            {/* Edit Modal - Appears in center */}
             <AnimatePresence>
               {editMode === 'username' && (
-                <>
+                <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
                   {/* Backdrop */}
                   <motion.div
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
                     onClick={() => setEditMode(null)}
-                    className="fixed inset-0 z-40 bg-black/50"
+                    className="absolute inset-0 bg-black/50"
                   />
 
                   {/* Edit Modal */}
                   <motion.div
-                    initial={{ opacity: 0, y: -20, scale: 0.95 }}
+                    initial={{ opacity: 0, y: 20, scale: 0.95 }}
                     animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -20, scale: 0.95 }}
+                    exit={{ opacity: 0, y: 20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-1/2 -translate-y-1/2 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl max-h-[85vh] overflow-y-auto"
+                    className="relative w-full max-w-sm glass-strong rounded-2xl p-6 shadow-2xl max-h-[85vh] overflow-y-auto"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="font-display font-semibold text-foreground text-lg">Edit Username</h3>
@@ -309,14 +309,14 @@ const Profile = () => {
                       </div>
                     </div>
                   </motion.div>
-                </>
+                </div>
               )}
             </AnimatePresence>
 
             {/* Edit Dream Company Modal */}
             <AnimatePresence>
               {editMode === 'company' && (
-                <>
+                <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
                   {/* Backdrop */}
                   <motion.div
                     initial={{ opacity: 0 }}
@@ -326,17 +326,17 @@ const Profile = () => {
                       setEditValue({ username: '', dreamCompany: '', photoPreview: null });
                       setEditMode(null);
                     }}
-                    className="fixed inset-0 z-40 bg-black/50"
+                    className="absolute inset-0 bg-black/50"
                   />
 
                   {/* Edit Modal */}
                   <motion.div
-                    initial={{ opacity: 0, y: -20, scale: 0.95 }}
+                    initial={{ opacity: 0, y: 20, scale: 0.95 }}
                     animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -20, scale: 0.95 }}
+                    exit={{ opacity: 0, y: 20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-1/2 -translate-y-1/2 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl max-h-[85vh] overflow-y-auto"
+                    className="relative w-full max-w-sm glass-strong rounded-2xl p-6 shadow-2xl max-h-[85vh] overflow-y-auto"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="font-display font-semibold text-foreground text-lg">Edit Dream Company</h3>
@@ -388,14 +388,14 @@ const Profile = () => {
                       </div>
                     </div>
                   </motion.div>
-                </>
+                </div>
               )}
             </AnimatePresence>
 
             {/* Edit Photo Modal */}
             <AnimatePresence>
               {editMode === 'photo' && (
-                <>
+                <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
                   {/* Backdrop */}
                   <motion.div
                     initial={{ opacity: 0 }}
@@ -405,17 +405,17 @@ const Profile = () => {
                       setEditValue({ username: '', dreamCompany: '', photoPreview: null });
                       setEditMode(null);
                     }}
-                    className="fixed inset-0 z-40 bg-black/50"
+                    className="absolute inset-0 bg-black/50"
                   />
 
                   {/* Edit Modal */}
                   <motion.div
-                    initial={{ opacity: 0, y: -20, scale: 0.95 }}
+                    initial={{ opacity: 0, y: 20, scale: 0.95 }}
                     animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -20, scale: 0.95 }}
+                    exit={{ opacity: 0, y: 20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-1/2 -translate-y-1/2 left-[5%] w-[90%] md:left-1/2 md:-translate-x-1/2 md:w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl max-h-[85vh] overflow-y-auto"
+                    className="relative w-full max-w-sm glass-strong rounded-2xl p-6 shadow-2xl max-h-[85vh] overflow-y-auto"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="font-display font-semibold text-foreground text-lg">Edit Profile Photo</h3>
@@ -486,7 +486,7 @@ const Profile = () => {
                       </div>
                     </div>
                   </motion.div>
-                </>
+                </div>
               )}
             </AnimatePresence>
 
