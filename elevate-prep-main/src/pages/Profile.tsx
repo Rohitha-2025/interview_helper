@@ -196,7 +196,7 @@ const Profile = () => {
                     exit={{ opacity: 0, y: -20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-24 left-1/2 transform -translate-x-1/2 w-96 glass-strong rounded-2xl p-4 space-y-2 z-50 shadow-2xl"
+                    className="fixed top-24 left-1/2 transform -translate-x-1/2 w-[calc(100vw-2rem)] max-w-sm glass-strong rounded-2xl p-4 space-y-2 z-50 shadow-2xl"
                   >
                     <div className="flex items-center justify-between mb-3">
                       <h3 className="font-display font-semibold text-foreground text-sm">Edit Profile</h3>
@@ -257,7 +257,7 @@ const Profile = () => {
                     exit={{ opacity: 0, y: -20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-32 left-1/2 transform -translate-x-1/2 w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl"
+                    className="fixed top-32 left-1/2 transform -translate-x-1/2 w-[calc(100vw-2rem)] max-w-sm glass-strong rounded-2xl p-6 z-50 shadow-2xl"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="font-display font-semibold text-foreground text-lg">Edit Username</h3>
@@ -336,7 +336,7 @@ const Profile = () => {
                     exit={{ opacity: 0, y: -20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-32 left-1/2 transform -translate-x-1/2 w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl"
+                    className="fixed top-32 left-1/2 transform -translate-x-1/2 w-[calc(100vw-2rem)] max-w-sm glass-strong rounded-2xl p-6 z-50 shadow-2xl"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="font-display font-semibold text-foreground text-lg">Edit Dream Company</h3>
@@ -415,7 +415,7 @@ const Profile = () => {
                     exit={{ opacity: 0, y: -20, scale: 0.95 }}
                     transition={{ type: "spring", damping: 20, stiffness: 300 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="fixed top-32 left-1/2 transform -translate-x-1/2 w-96 glass-strong rounded-2xl p-6 z-50 shadow-2xl"
+                    className="fixed top-32 left-1/2 transform -translate-x-1/2 w-[calc(100vw-2rem)] max-w-sm glass-strong rounded-2xl p-6 z-50 shadow-2xl"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="font-display font-semibold text-foreground text-lg">Edit Profile Photo</h3>
